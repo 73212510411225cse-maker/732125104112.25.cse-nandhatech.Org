@@ -1,0 +1,6 @@
+{
+  "name": "NeonBite Food Delivery",
+  "description": "A modern, premium food delivery mobile app with vibrant neon UI, live order tracking, multi-role views, customized orders, and checkout.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
